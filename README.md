@@ -6,6 +6,7 @@ This list explores awesome projects that uses blockchain technologies.
 
 ## Contents
 - [DeFI & Finance](#defi--finance)
+- [Gaming & Entertainment](#gaming--entertainment)
 - [Insurance](#insurance)
 - [Supply Chain](#supply-chain)
 - [Digital Identity & SSI](#digital-identity--ssi)
@@ -31,6 +32,10 @@ This list explores awesome projects that uses blockchain technologies.
 - 🔵[Dash](https://www.dash.org/) - Payment solution for instant transactions and micro-fees.
 - 🔵[MakerDAO](https://makerdao.com/en/) - Decentralized lending plattform with own stable coin called DAI
 - [Lazerpay](https://www.lazerpay.finance/) - Empower your business to accept payments globally, earn rewards and invest in crypto.
+
+## Gaming & Entertainment
+
+- [Block Lottos](https://blocklottos.com/games) - Polygon and Base lottery games with public draw data, smart contract settlement, and wallet-signed ticket transactions.
 
 ## Insurance
 - [Ryskex](https://ryskex.com) - "Next level of risk and captive management driven by artificial intelligence and blockchain technology"
